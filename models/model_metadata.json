@@ -1,0 +1,9 @@
+{
+  "best_model_name": "Ridge Regression",
+  "r2_score": 0.9078,
+  "rmse": 4115.32,
+  "mae": 2285.19,
+  "residual_std": 4114.9,
+  "mlflow_run_id": "289951b9b579493d8a237ef3b30ab38f",
+  "registered_model_name": "Medical_Insurance_Best_Model"
+}
